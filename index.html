@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d18"><title>YZRILL STORE — Top Up Game</title>
+<style>
+:root{color-scheme:dark;--bg:#090d18;--panel:#121a2b;--line:#26334b;--text:#f4f7ff;--muted:#a9b5ca;--accent:#8b7cff;--cyan:#37d6d0}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#1b2350 0,transparent 48%),var(--bg);color:var(--text);font:16px system-ui,Arial,sans-serif}.wrap{max-width:980px;margin:auto;padding:22px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px}.logo{font-weight:900;letter-spacing:1.5px;font-size:22px}.logo span{color:var(--accent)}.pill{border:1px solid var(--line);border-radius:30px;padding:8px 12px;color:var(--cyan);font-size:13px}.hero{padding:55px 0 30px}.hero h1{font-size:clamp(34px,7vw,60px);line-height:1.03;margin:12px 0}.hero p,.muted{color:var(--muted);line-height:1.6}.tag{color:var(--cyan);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.card{background:linear-gradient(145deg,#17223a,#101727);border:1px solid var(--line);border-radius:18px;padding:18px}.card h2{margin:4px 0 8px}.game{font-size:34px}.items{display:grid;gap:9px;margin-top:14px}.item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px;background:#0d1423;border:1px solid var(--line);border-radius:12px}.item strong{display:block}.item small{color:var(--muted)}button{background:var(--accent);color:white;border:0;border-radius:10px;padding:10px 13px;font-weight:800;cursor:pointer}.section{margin:24px 0}.section h2{font-size:23px}.pay{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.pay div{padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}.number{font-size:20px;font-weight:800;letter-spacing:.5px}.notice{border-left:3px solid var(--cyan);padding:12px 14px;background:#10202b;color:var(--muted);border-radius:8px}.foot{padding:28px 0;color:var(--muted);font-size:13px;text-align:center}a{color:var(--cyan)}
+</style></head>
+<body><main class="wrap">
+<header class="top"><div class="logo">YZRILL <span>STORE</span></div><div class="pill">● Layanan Top Up Game</div></header>
+<section class="hero"><div class="tag">Top up cepat • Aman • Manual diproses</div><h1>Isi game kamu.<br><span style="color:var(--accent)">Main lebih seru.</span></h1><p>Pilih paket Free Fire atau Mobile Legends, lalu pesan melalui WhatsApp. Pesanan akan diproses admin setelah pembayaran dikonfirmasi.</p><a href="#produk"><button>Lihat produk</button></a></section>
+<section id="produk" class="section"><h2>Pilih game</h2><div class="grid">
+<article class="card"><div class="game">🔥</div><h2>Free Fire</h2><p class="muted">Pilih nominal diamond yang ingin kamu pesan.</p><div class="items">
+<div class="item"><div><strong>5 Diamonds</strong><small>Free Fire</small></div><button onclick="order('Free Fire','5 Diamonds')">Pesan</button></div>
+<div class="item"><div><strong>12 Diamonds</strong><small>Free Fire</small></div><button onclick="order('Free Fire','12 Diamonds')">Pesan</button></div>
+<div class="item"><div><strong>50 Diamonds</strong><small>Free Fire</small></div><button onclick="order('Free Fire','50 Diamonds')">Pesan</button></div>
+<div class="item"><div><strong>70 Diamonds</strong><small>Free Fire</small></div><button onclick="order('Free Fire','70 Diamonds')">Pesan</button></div>
+<div class="item"><div><strong>140 Diamonds</strong><small>Free Fire</small></div><button onclick="order('Free Fire','140 Diamonds')">Pesan</button></div>
+</div></article>
+<article class="card"><div class="game">⚔️</div><h2>Mobile Legends</h2><p class="muted">Pilih paket diamond Mobile Legends.</p><div class="items">
+<div class="item"><div><strong>5 Diamonds</strong><small>Mobile Legends</small></div><button onclick="order('Mobile Legends','5 Diamonds')">Pesan</button></div>
+<div class="item"><div><strong>12 Diamonds</strong><small>Mobile Legends</small></div><button onclick="order('Mobile Legends','12 Diamonds')">Pesan</button></div>
+<div class="item"><div><strong>28 Diamonds</strong><small>Mobile Legends</small></div><button onclick="order('Mobile Legends','28 Diamonds')">Pesan</button></div>
+<div class="item"><div><strong>Weekly Diamond Pass</strong><small>Mobile Legends</small></div><button onclick="order('Mobile Legends','Weekly Diamond Pass')">Pesan</button></div>
+</div></article></div></section>
+<section class="section"><h2>Pembayaran</h2><div class="pay"><div><div class="muted">DANA</div><div class="number">082379647753</div></div><div><div class="muted">GoPay</div><div class="number">082379647753</div></div><div><div class="muted">QRIS</div><p class="muted">Minta kode QRIS kepada admin melalui WhatsApp.</p></div></div></section>
+<section class="section notice"><strong>Informasi pemesanan</strong><br>Setelah menekan tombol Pesan, kirim User ID game dan nickname kepada admin. Lakukan pembayaran setelah admin mengonfirmasi total harga. Diamond dikirim manual setelah pembayaran diverifikasi.</section>
+<section class="section"><h2>Butuh bantuan?</h2><p class="muted">Hubungi admin YZRILL STORE melalui WhatsApp.</p><a href="https://wa.me/6282379647753" target="_blank" rel="noopener"><button>Chat Admin</button></a></section>
+<footer class="foot">© <span id="year"></span> YZRILL STORE. All rights reserved.</footer>
+</main><script>function order(game,pack){const msg=`Halo admin YZRILL STORE, saya mau pesan:\nGame: ${game}\nPaket: ${pack}\nUser ID / Server: \nNickname: \nMohon info total harga dan cara pembayaran.`;window.open('https://wa.me/6282379647753?text='+encodeURIComponent(msg),'_blank')}document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
